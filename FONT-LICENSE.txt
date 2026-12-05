@@ -1,0 +1,5 @@
+DejaVu Sans and DejaVu Sans Bold are bundled in this repo under the
+DejaVu Fonts License (free, permissive). The full licence text is the
+standard DejaVu license: fonts may be used, copied and distributed
+freely, with or without modification, provided the licence is included
+with redistributions. Source: the DejaVu Fonts project.
